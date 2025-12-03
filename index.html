@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pooja N | Portfolio</title>
+    <style>
+        :root {
+            --bg: #f5f5f7;
+            --card-bg: #ffffffcc;
+            --accent: #8b5cf6;
+            --text: #222;
+        }
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            transition: 0.3s ease;
+        }
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(135deg, #a78bfa, #c084fc);
+            color: white;
+            animation: fadeIn 1.5s ease;
+        }
+        nav a {
+            margin: 0 12px;
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+        nav a:hover {
+            opacity: 0.8;
+        }
+        section {
+            padding: 60px 40px;
+            max-width: 900px;
+            margin: auto;
+            background: var(--card-bg);
+            backdrop-filter: blur(8px);
+            margin-top: 40px;
+            border-radius: 20px;
+            box-shadow: 0 8px 20px #00000015;
+            animation: floatUp 1s ease;
+        }
+        h2 {
+            color: var(--accent);
+            font-size: 28px;
+        }
+        ul { line-height: 1.8; }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes floatUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Pooja N</h1>
+        <p>Full Stack Developer (in progress) | B.Tech 2nd Year</p>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>Hello! I'm Pooja, a second-year B.Tech student passionate about full-stack development. I'm currently learning and building projects to improve my skills. I have attended a college hackathon, which gave me hands-on experience collaborating and developing creative solutions.</p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Learning Full Stack Development</li>
+            <li>Problem Solving</li>
+            <li>Git & GitHub (beginner)</li>
+            <li>Generative AI (Basic Level Certification)</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+        <p>As I'm still learning, here are some simple projects I've worked on:</p>
+        <ul>
+            <li>Personal Portfolio Website (this one!)</li>
+            <li>Small UI components while practicing HTML, CSS, and JS</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:poojakumwat80500@gmail.com">poojakumwat80500@gmail.com</a></p>
+        <p>GitHub: <a href="https://github.com/pooja80-n" target="_blank">github.com/pooja80-n</a></p>
+    </section>
+
+    <script>
+        console.log("Portfolio Loaded Successfully!");
+    </script>
+</body>
+</html>
